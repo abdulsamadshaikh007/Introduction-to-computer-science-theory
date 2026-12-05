@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>About Me</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Personal Background & Skills</h2>
+        <p>I am currently enrolled in the <b>Bachelor of Science in Software Engineering</b> program. I have done <b>Certification in Digtial Marketing</b> from <b>Institute of Business Administration(IBA Karachi)</b>.</p>
+        
+        <h3>My Core Interests:</h3>
+        <ul>
+            <li>Web Development (HTML & CSS)</li>
+            <li>Learning Programming and Logic Building</li>
+            <li>To Integrate Hardware using Software</li>
+        </ul>
+
+        <h3>Profile Picture Example</h3>
+        <!-- Replace logo.png with any image file in your directory -->
+        <img src="/insta post 1 .png" alt="Profile Picture" width="250px" height="350px" border="2" />
+    </div>
+</body>
+</html>

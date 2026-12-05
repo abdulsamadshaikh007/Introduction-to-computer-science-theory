@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Class Schedule</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Semester Timetable</h2>
+        <table border="1" cellpadding="10" cellspacing="2">
+            <tr>
+                <th>Day</th>
+                <th>Course Name</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Introduction to Computer Science (CSC-1108)</td>
+                <td>09:00 AM - 11:00 AM</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Applied Physics</td>
+                <td>11:30 AM - 01:30 PM</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>Fundamentals of Programming Lab</td>
+                <td>02:00 PM - 05:00 PM</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

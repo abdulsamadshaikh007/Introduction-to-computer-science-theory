@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Academic Projects</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Featured Works</h2>
+        <ol>
+            <li><b>Smart System Prototype:</b> Built using basic logic and sensor modules.</li>
+            <li><b>Static Web Pages:</b> Designed responsive multi-page layouts using HTML5 and CSS.</li>
+            <li><b>Programming Lab Tasks:</b> Developed foundational console applications.</li>
+        </ol>
+        <br>
+        <p>Click below to visit an external reference link:</p>
+        <a href="https://szabist.edu.pk/" target="_main">Visit SZABIST Official Website</a>
+    </div>
+</body>
+</html>

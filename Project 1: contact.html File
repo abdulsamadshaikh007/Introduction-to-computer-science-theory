@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Contact & Feedback</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Get in Touch</h2>
+        <form>
+            <label for="fname">Full Name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="Enter your name"><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="text" id="email" name="email" placeholder="Enter your email"><br><br>
+
+            <p>What did you think of my portfolio?</p>
+            <input type="radio" id="good" name="rating">
+            <label for="good">Very Aesthetic</label><br>
+            <input type="radio" id="avg" name="rating">
+            <label for="avg">Average</label><br><br>
+
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </div>
+</body>
+</html>
